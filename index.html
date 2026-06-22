@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bojja Hema Lakshmi — Full Stack Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Background layers -->
+<div class="aurora"></div>
+<div class="grid-bg"></div>
+<div class="scan-line"></div>
+
+<!-- Page sections -->
+<div id="pages">
+
+  <!-- HOME -->
+  <section class="page active" id="pg-home">
+    <div class="hero-glow"></div>
+    <p class="eyebrow"><span class="dim"></span> welcome to my portfolio</p>
+    <h1>
+      Bojja Hema Lakshmi
+      <span class="role">Full Stack Developer</span>
+    </h1>
+    <p class="lead">Building web applications from the database up to the pixel. Currently on the Full Stack Web Development track with Future Interns.</p>
+    <div class="btn-row">
+      <button class="btn primary" data-route="projects">View Projects</button>
+      <button class="btn" data-route="contact">Get in Touch</button>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="page" id="pg-about">
+    <p class="eyebrow"><span class="dim"> </span> about me</p>
+    <h2>Who I am</h2>
+    <div class="about-body">
+      <p>I'm Bojja Hema Lakshmi, an aspiring Full Stack Developer passionate about creating innovative, user-centered web applications. My journey began with a curiosity about technology and has grown into a commitment to building solutions that solve real-world problems. Through projects ranging from safety-focused web applications to interactive portfolio experiences, I continuously strengthen my skills in frontend and backend development. I believe in writing clean, efficient code and creating digital experiences that are both functional and visually engaging. Every project is an opportunity to learn, innovate, and make a meaningful impact through technology.</p>
+    </div>
+    <div class="cards" style="max-width:520px;">
+      <div class="card"><h3>Frontend</h3><ul class="skill-ul"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React.js</li></ul></div>
+      <div class="card"><h3>Backend</h3><ul class="skill-ul"><li>Node.js</li><li>Express</li></ul></div>
+      <div class="card"><h3>Database</h3><ul class="skill-ul"><li>MongoDB</li><li>MySQL</li></ul></div>
+      <div class="card"><h3>Tools</h3><ul class="skill-ul"><li>Git / GitHub</li><li>VS Code</li><li>Postman</li></ul></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="page" id="pg-projects">
+    <p class="eyebrow"><span class="dim"></span> projects</p>
+    <h2>Things I've built</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>women-safety-web-app</h3>
+        <p>Women Safety Web Application that enables users to send their live location instantly, trigger an SOS alert, and make emergency calls to the police with a single click. Designed to provide quick assistance and improve personal safety during emergency situations using modern web technologies.</p>
+        <div class="tags"> <span>HTML5</span> <span>CSS3</span> <span>JavaScript</span> <span>Geolocation API</span> <span>JGoogle Maps Embed</span> <span>WhatsApp API</span></div>
+        <div class="card-links"><a href="https://github.com/hemalakshmi8121/women-safety-web-app/blob/main/women%20safety.html">Code ↗</a><a href="https://hemalakshmi8121.github.io/women-safety-web-app/">Live ↗</a></div>
+      </div>
+      <div class="card">
+        <h3>Portfolio Website</h3>
+        <p>A modern and interactive personal portfolio website showcasing my skills, projects, and journey as a Full Stack Developer. Built with HTML, CSS, and JavaScript, featuring a unique wheel-based navigation system, responsive design, and engaging user experience</p>
+        <div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript(Vanilla JS)</span></div>
+        <div class="card-links"><a href="#">Code ↗</a><a href="#">Live ↗</a></div>
+      </div>
+      <div class="card">
+        <h3>Future Interns — Task 1</h3>
+        <p>This portfolio site, built as Task 1 for the Full Stack Web Development program.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+        <div class="card-links"><a href="#">Code ↗</a><a href="#">Live ↗</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="page" id="pg-contact">
+    <p class="eyebrow"><span class="dim"></span> contact</p>
+    <h2>Get in touch</h2>
+    <p class="lead" style="font-size:0.82rem;max-width:360px;">Open to internships and full-stack roles. Drop me a message.</p>
+    <form class="cform" id="cform">
+      <div><label>Name</label><input type="text" placeholder="Your name" required></div>
+      <div><label>Email</label><input type="email" placeholder="you@email.com" required></div>
+      <div><label>Message</label><textarea rows="4" placeholder="Say hello..." required></textarea></div>
+      <button type="submit" class="btn primary" style="align-self:center">Send →</button>
+    </form>
+    <div class="soc">
+      <a href="https://github.com/hemalakshmi8121">GitHub</a>
+      <a href="https://www.linkedin.com/in/hema-lakshmi-06315032b?utm_source=share_via&utm_content=profile&utm_medium=member_android">LinkedIn</a>
+      <a href="mailto:hemalakshmi.8121@gmail.com?subject=Inquiry&body=Hello,%20I%20would%20like%20to%20know%20more.">
+    Email Us
+</a>
+    </div>
+  </section>
+
+</div>
+
+<!-- ────── WHEEL NAV ────── -->
+<div class="wheel-wrap">
+  <div class="wheel" id="wheel">
+    <div class="wheel-halo"></div>
+    <div class="wheel-face">
+      <div class="wr wr-1"></div>
+      <div class="wr wr-2"></div>
+      <div class="wr wr-3"></div>
+      <div class="wr wr-core"></div>
+    </div>
+    <!-- Nav dots: data-a = angle on arc -->
+    <button class="nd active" data-route="home"     data-a="-60">
+      <span class="nd-icon">⌂</span><span class="nd-lbl">Home</span>
+    </button>
+    <button class="nd"        data-route="about"    data-a="-20">
+      <span class="nd-icon">◉</span><span class="nd-lbl">About</span>
+    </button>
+    <button class="nd"        data-route="projects" data-a="20">
+       <span class="nd-icon">◈</span><span class="nd-lbl">Projects</span>
+    </button>
+    <button class="nd"        data-route="contact"  data-a="60">
+      <span class="nd-icon">✦</span><span class="nd-lbl">Contact</span>
+    </button>
+  </div>
+  <!-- 9-o'clock indicator -->
+  <div class="wheel-indicator">
+    <div class="wi-line"></div>
+    <div class="wi-dot"></div>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
